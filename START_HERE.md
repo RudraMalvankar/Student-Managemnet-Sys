@@ -5,6 +5,7 @@
 Your **Academic Core** student management system is fully set up with Git and GitHub integration.
 
 ### Location
+
 ```
 c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 ```
@@ -14,6 +15,7 @@ c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 ## 🚀 STEP 1: Run the Application (Test First)
 
 ### Windows - Easiest Way:
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 run.bat
@@ -22,6 +24,7 @@ run.bat
 **Or just double-click `run.bat` in File Explorer**
 
 ### Linux/Mac:
+
 ```bash
 cd ~/Student-Managemnet-Sys
 chmod +x run.sh
@@ -33,12 +36,14 @@ chmod +x run.sh
 ## 📤 STEP 2: Push to GitHub
 
 ### Option A: Automated (Recommended)
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 git_setup.bat
 ```
 
 This will:
+
 - ✓ Initialize git
 - ✓ Stage all files
 - ✓ Create first commit
@@ -47,6 +52,7 @@ This will:
 - ✓ Ask to push
 
 ### Option B: Manual Commands
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 
@@ -65,6 +71,7 @@ git push -u origin main
 When you push, GitHub will ask for authentication. Choose one:
 
 ### Method 1: Personal Access Token (RECOMMENDED)
+
 1. Go to: https://github.com/settings/tokens
 2. Click "Generate new token (classic)"
 3. Check the "repo" checkbox
@@ -72,12 +79,14 @@ When you push, GitHub will ask for authentication. Choose one:
 5. When git asks for password: **paste the token**
 
 ### Method 2: GitHub CLI
+
 ```bash
 # Install from https://cli.github.com/ first
 gh auth login
 ```
 
 ### Method 3: SSH Keys
+
 ```bash
 ssh-keygen -t rsa -b 4096 -C "your.email@example.com"
 # Add the public key to: https://github.com/settings/keys
@@ -141,25 +150,30 @@ StudentAcademyManagementSystem/
 ## 🎯 What to Do Right Now
 
 ### Option 1: Fast Track (Just Run It)
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 run.bat
 ```
+
 ✓ Compiles code
 ✓ Starts application
 ✓ You can use it immediately
 
 ### Option 2: Push to GitHub (Recommended)
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 git_setup.bat
 ```
+
 ✓ Initializes git
 ✓ Commits code
 ✓ Pushes to GitHub
 ✓ Prompts for authentication
 
 ### Option 3: Do Both
+
 ```bash
 # First, test the app
 run.bat
@@ -173,6 +187,7 @@ git_setup.bat
 ## 📚 How to Access the Application
 
 ### While Running:
+
 ```
 --- Main Menu ---
 1.  Add New Student
@@ -190,6 +205,7 @@ git_setup.bat
 **Simply type a number and press Enter**
 
 ### Data:
+
 - ✓ Saved automatically to `data/students.dat`
 - ✓ Backed up automatically
 - ✓ Persists between sessions
@@ -200,6 +216,7 @@ git_setup.bat
 ## ✨ Features Available
 
 ### Core Operations:
+
 ✓ Add students (auto-generated IDs)
 ✓ View all students (formatted table)
 ✓ Search by ID (quick lookup)
@@ -208,12 +225,14 @@ git_setup.bat
 ✓ Delete students (with confirmation)
 
 ### Filtering & Analysis:
+
 ✓ Filter by enrollment status
 ✓ Find high achievers (GPA filter)
 ✓ View system statistics
 ✓ Average GPA calculation
 
 ### Data Management:
+
 ✓ Local file storage (no database)
 ✓ Automatic backup system
 ✓ Full data persistence
@@ -258,13 +277,13 @@ A: Thousands! Performance stays good up to 10,000+ students
 
 ## 📞 Support Docs
 
-| File | Purpose |
-|------|---------|
-| README.md | Complete technical documentation |
-| QUICKSTART.md | Quick start with examples |
-| ACCESS_AND_RUN.md | How to access & use the app |
-| SETUP_AND_DEPLOYMENT.md | Detailed setup instructions |
-| PROJECT_DELIVERY.md | Project information & stats |
+| File                    | Purpose                          |
+| ----------------------- | -------------------------------- |
+| README.md               | Complete technical documentation |
+| QUICKSTART.md           | Quick start with examples        |
+| ACCESS_AND_RUN.md       | How to access & use the app      |
+| SETUP_AND_DEPLOYMENT.md | Detailed setup instructions      |
+| PROJECT_DELIVERY.md     | Project information & stats      |
 
 ---
 
@@ -297,12 +316,14 @@ A: Thousands! Performance stays good up to 10,000+ students
 **Choose one:**
 
 ### Just Want to Run It?
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 run.bat
 ```
 
 ### Want to Push to GitHub?
+
 ```bash
 cd c:\Users\mypc\Desktop\shweta_Srushti\StudentAcademyManagementSystem
 git_setup.bat
