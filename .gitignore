@@ -1,0 +1,74 @@
+# Compiled Java files
+*.class
+*.ctxt
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Mobile Tools for Java (MTOOLKIT)
+.mtj.tmp/
+
+# Class Path variable support
+*.jps
+
+# Unit test reports
+target/
+junit-platform-suite-engine/
+
+# Generated files
+bin/
+build/
+dist/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+build/
+
+# Log files
+*.log
+logs/
+
+# Node (if used with npm)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
+data/*.dat
+data/*.dat.bak
+*.bak
+
+# Temporary files
+*.tmp
+temp/
